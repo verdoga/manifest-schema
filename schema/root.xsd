@@ -13,5 +13,10 @@
     </xs:annotation>
 
     <xs:include schemaLocation="manifest.xsd"/>
+    <xs:include schemaLocation="meta.xsd"/>
+
+    <xs:include schemaLocation="types/non-blank-string.xsd"/>
+    <xs:include schemaLocation="types/non-whitespace-string.xsd"/>
+    <xs:include schemaLocation="types/date-time-timezone.xsd"/>
 
 </xs:schema>

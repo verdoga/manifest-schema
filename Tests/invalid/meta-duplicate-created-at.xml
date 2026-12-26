@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<manifest xmlns="https://github.com/verdoga/manifest-schema" version="2.0">
+    <meta>
+        <course>Английский язык</course>
+        <created-at>2026-03-15T10:30:00Z</created-at>
+        <updated-at>2026-03-15T10:30:00Z</updated-at>
+        <generator>Language Manifest Editor</generator>
+        <generator-version>1.2.0</generator-version>
+        <short-name>ENG-A1</short-name>
+        <description>Курс для начинающих</description>
+        <created-at>2026-03-15T10:30:00Z</created-at>
+    </meta>
+</manifest>
