@@ -11,4 +11,7 @@
         <description>Курс для начинающих</description>
         <course>Английский язык</course>
     </meta>
+    <nodes>
+        <root id="0"/>
+    </nodes>
 </manifest>

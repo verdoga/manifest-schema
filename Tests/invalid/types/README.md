@@ -17,4 +17,6 @@
 - [date-time-timezone-updated-at-missing-zone.xml](date-time-timezone-updated-at-missing-zone.xml) — **Отклонить**. У `updated-at` отсутствует часовой пояс.
 - [date-time-timezone-calendar.xml](date-time-timezone-calendar.xml) — **Отклонить**. В феврале нет 30-го числа.
 - [date-time-timezone-offset.xml](date-time-timezone-offset.xml) — **Отклонить**. Смещение `+15:00` вне допустимого диапазона.
+- [order-zero.xml](order-zero.xml) — **Отклонить**. Позиция равна нулю.
+- [strict-boolean-number.xml](strict-boolean-number.xml) — **Отклонить**. Число `1` в поле `hidden` запрещено.
 - [README.md](README.md) — Описание содержимого каталога.

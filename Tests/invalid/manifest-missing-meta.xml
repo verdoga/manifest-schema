@@ -1,3 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<manifest xmlns="https://github.com/verdoga/manifest-schema" version="2.0"/>
+<manifest xmlns="https://github.com/verdoga/manifest-schema" version="2.0">
+    <nodes>
+        <root id="0"/>
+    </nodes>
+</manifest>

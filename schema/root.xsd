@@ -19,4 +19,16 @@
     <xs:include schemaLocation="types/non-whitespace-string.xsd"/>
     <xs:include schemaLocation="types/date-time-timezone.xsd"/>
 
+    <xs:include schemaLocation="nodes.xsd"/>
+    <xs:include schemaLocation="nodes/root.xsd"/>
+    <xs:include schemaLocation="nodes/node.xsd"/>
+    <xs:include schemaLocation="nodes/node-id.xsd"/>
+    <xs:include schemaLocation="nodes/node-parent.xsd"/>
+    <xs:include schemaLocation="nodes/unit.xsd"/>
+    <xs:include schemaLocation="nodes/section.xsd"/>
+    <xs:include schemaLocation="nodes/lesson.xsd"/>
+    <xs:include schemaLocation="nodes/lesson/document-id.xsd"/>
+    <xs:include schemaLocation="types/order.xsd"/>
+    <xs:include schemaLocation="types/strict-boolean.xsd"/>
+
 </xs:schema>

@@ -10,4 +10,7 @@
         <description>Первая строка
 Вторая строка</description>
     </meta>
+    <nodes>
+        <root id="0"/>
+    </nodes>
 </manifest>

@@ -9,4 +9,7 @@
         <generator-version>1.2.0</generator-version>
         <description>Курс для начинающих</description>
     </meta>
+    <nodes>
+        <root id="0"/>
+    </nodes>
 </manifest>

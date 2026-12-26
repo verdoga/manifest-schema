@@ -9,4 +9,7 @@
         <generator-version>1.2.0</generator-version>
     </meta>
     <manifest version="2.0"/>
+    <nodes>
+        <root id="0"/>
+    </nodes>
 </manifest>

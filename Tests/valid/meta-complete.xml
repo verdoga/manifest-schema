@@ -10,4 +10,7 @@
         <short-name>ENG-A1</short-name>
         <description>Курс для начинающих</description>
     </meta>
+    <nodes>
+        <root id="0"/>
+    </nodes>
 </manifest>

@@ -11,4 +11,7 @@
         <description>Курс для начинающих</description>
         <created-at>2026-03-15T10:30:00Z</created-at>
     </meta>
+    <nodes>
+        <root id="0"/>
+    </nodes>
 </manifest>

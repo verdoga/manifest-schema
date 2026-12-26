@@ -11,4 +11,7 @@
         <description>Курс для начинающих</description>
         <short-name>ENG-A1</short-name>
     </meta>
+    <nodes>
+        <root id="0"/>
+    </nodes>
 </manifest>

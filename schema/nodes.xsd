@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/manifest-schema"
+    targetNamespace="https://github.com/verdoga/manifest-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="NodesType">
+        <xs:sequence>
+            <xs:element name="root" type="RootNodeType"/>
+            <xs:choice minOccurs="0" maxOccurs="unbounded">
+                <xs:element name="unit" type="UnitNodeType"/>
+                <xs:element name="section" type="SectionNodeType"/>
+                <xs:element name="lesson" type="LessonNodeType"/>
+            </xs:choice>
+        </xs:sequence>
+    </xs:complexType>
+
+</xs:schema>

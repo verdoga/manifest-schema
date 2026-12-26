@@ -11,4 +11,7 @@
         <description>Курс для начинающих</description>
         <generator>Language Manifest Editor</generator>
     </meta>
+    <nodes>
+        <root id="0"/>
+    </nodes>
 </manifest>

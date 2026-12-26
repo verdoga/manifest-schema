@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns="https://github.com/verdoga/manifest-schema"
+    targetNamespace="https://github.com/verdoga/manifest-schema"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:complexType name="RootNodeType">
+        <xs:attribute name="id" type="NodeParentType" use="required" fixed="0"/>
+    </xs:complexType>
+
+</xs:schema>

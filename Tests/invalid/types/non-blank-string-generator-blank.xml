@@ -8,4 +8,7 @@
         <generator>   </generator>
         <generator-version>1.2.0</generator-version>
     </meta>
+    <nodes>
+        <root id="0"/>
+    </nodes>
 </manifest>

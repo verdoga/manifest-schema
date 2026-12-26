@@ -8,4 +8,7 @@
         <generator>Language Manifest Editor</generator>
         <generator-version>   </generator-version>
     </meta>
+    <nodes>
+        <root id="0"/>
+    </nodes>
 </manifest>

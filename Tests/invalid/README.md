@@ -35,4 +35,19 @@
 - [meta-forbidden-extra.xml](meta-forbidden-extra.xml) — **Отклонить**. Элемент `extra` не разрешён внутри `meta`.
 - [meta-revision.xml](meta-revision.xml) — **Отклонить**. Атрибут `revision` у `meta` запрещён.
 - [manifest-revisions.xml](manifest-revisions.xml) — **Отклонить**. Раздел `revisions` запрещён.
+- [nodes/](nodes/) — Отрицательные тесты полей нод курса.
+- [manifest-missing-nodes.xml](manifest-missing-nodes.xml) — **Отклонить**. Отсутствует обязательный реестр.
+- [manifest-duplicate-nodes.xml](manifest-duplicate-nodes.xml) — **Отклонить**. Реестр повторяется.
+- [nodes-missing-root.xml](nodes-missing-root.xml) — **Отклонить**. В реестре отсутствует корень.
+- [nodes-duplicate-root.xml](nodes-duplicate-root.xml) — **Отклонить**. Второй корень запрещён.
+- [nodes-root-position.xml](nodes-root-position.xml) — **Отклонить**. Корень записан после модуля.
+- [nodes-unknown.xml](nodes-unknown.xml) — **Отклонить**. Тип ноды `topic` не объявлен.
+- [manifest-duplicate-id.xml](manifest-duplicate-id.xml) — **Отклонить**. У модуля и урока совпадают идентификаторы.
+- [manifest-duplicate-order.xml](manifest-duplicate-order.xml) — **Отклонить**. Модуль и раздел делят позицию у корня.
+- [manifest-missing-parent.xml](manifest-missing-parent.xml) — **Отклонить**. Нода с номером 9 отсутствует.
+- [manifest-unit-under-unit.xml](manifest-unit-under-unit.xml) — **Отклонить**. Родителем модуля указан `unit` вместо корня.
+- [manifest-unit-under-section.xml](manifest-unit-under-section.xml) — **Отклонить**. Родителем модуля указан `section` вместо корня.
+- [manifest-unit-under-lesson.xml](manifest-unit-under-lesson.xml) — **Отклонить**. Родителем модуля указан `lesson` вместо корня.
+- [manifest-lesson-under-lesson.xml](manifest-lesson-under-lesson.xml) — **Отклонить**. Урок не может быть родителем `lesson`.
+- [manifest-section-under-lesson.xml](manifest-section-under-lesson.xml) — **Отклонить**. Урок не может быть родителем `section`.
 - [README.md](README.md) — Описание содержимого каталога.

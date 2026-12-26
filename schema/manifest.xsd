@@ -12,6 +12,7 @@
         <xs:complexType>
             <xs:sequence>
                 <xs:element name="meta" type="MetaType"/>
+                <xs:element name="nodes" type="NodesType"/>
             </xs:sequence>
 
             <xs:attribute
@@ -20,6 +21,32 @@
                 use="required"
                 fixed="2.0"/>
         </xs:complexType>
+
+        <xs:key name="nodeId">
+            <xs:selector xpath="lm:nodes/*"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
+        <xs:key name="rootId">
+            <xs:selector xpath="lm:nodes/lm:root"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
+        <xs:key name="parentId">
+            <xs:selector xpath="lm:nodes/lm:root | lm:nodes/lm:unit | lm:nodes/lm:section"/>
+            <xs:field xpath="@id"/>
+        </xs:key>
+        <xs:keyref name="unitParent" refer="lm:rootId">
+            <xs:selector xpath="lm:nodes/lm:unit"/>
+            <xs:field xpath="lm:parent"/>
+        </xs:keyref>
+        <xs:keyref name="nodeParent" refer="lm:parentId">
+            <xs:selector xpath="lm:nodes/lm:section | lm:nodes/lm:lesson"/>
+            <xs:field xpath="lm:parent"/>
+        </xs:keyref>
+        <xs:unique name="nodeOrder">
+            <xs:selector xpath="lm:nodes/lm:unit | lm:nodes/lm:section | lm:nodes/lm:lesson"/>
+            <xs:field xpath="lm:parent"/>
+            <xs:field xpath="lm:order"/>
+        </xs:unique>
     </xs:element>
 
 </xs:schema>
