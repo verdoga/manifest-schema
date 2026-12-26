@@ -6,4 +6,6 @@
 - [unit.xml](unit.xml) — **Принять**. Пустой модуль с заголовком и собственным флагом скрытия.
 - [section.xml](section.xml) — **Принять**. Раздел без потомков.
 - [lesson.xml](lesson.xml) — **Принять**. Скрытый урок непосредственно под корнем.
+- [unit-description.xml](unit-description.xml) — **Принять**. Описание заполнено.
+- [section-description.xml](section-description.xml) — **Принять**. Описание заполнено.
 - [README.md](README.md) — Описание содержимого каталога.

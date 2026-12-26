@@ -12,6 +12,7 @@
             <xs:extension base="NodeType">
                 <xs:sequence>
                     <xs:element name="title" type="NonBlankStringType"/>
+                    <xs:element name="description" type="NonBlankStringType" minOccurs="0"/>
                 </xs:sequence>
             </xs:extension>
         </xs:complexContent>

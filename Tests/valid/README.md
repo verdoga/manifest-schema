@@ -9,6 +9,6 @@
 - [meta-with-short-name.xml](meta-with-short-name.xml) — **Принять**. Из необязательных полей заполнено только `short-name`.
 - [meta-with-description.xml](meta-with-description.xml) — **Принять**. Из необязательных полей заполнено только `description`.
 - [nodes/](nodes/) — Положительные тесты полей нод курса.
-- [nodes.xml](nodes.xml) — **Принять**. Все допустимые связи, вложенные разделы и повторное включение урока с разной видимостью.
+- [nodes.xml](nodes.xml) — **Принять**. Все допустимые связи, вложенные разделы и уроки с разными идентификаторами документов.
 - [manifest-forward-parent.xml](manifest-forward-parent.xml) — **Принять**. Родитель указан после урока. В нумерации есть пропуск.
 - [README.md](README.md) — Описание содержимого каталога.

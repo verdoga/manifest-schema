@@ -26,6 +26,10 @@
             <xs:selector xpath="lm:nodes/*"/>
             <xs:field xpath="@id"/>
         </xs:key>
+        <xs:key name="lessonDocumentId">
+            <xs:selector xpath="lm:nodes/lm:lesson"/>
+            <xs:field xpath="lm:document-id"/>
+        </xs:key>
         <xs:key name="rootId">
             <xs:selector xpath="lm:nodes/lm:root"/>
             <xs:field xpath="@id"/>

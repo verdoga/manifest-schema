@@ -50,4 +50,5 @@
 - [manifest-unit-under-lesson.xml](manifest-unit-under-lesson.xml) — **Отклонить**. Родителем модуля указан `lesson` вместо корня.
 - [manifest-lesson-under-lesson.xml](manifest-lesson-under-lesson.xml) — **Отклонить**. Урок не может быть родителем `lesson`.
 - [manifest-section-under-lesson.xml](manifest-section-under-lesson.xml) — **Отклонить**. Урок не может быть родителем `section`.
+- [manifest-duplicate-document-id.xml](manifest-duplicate-document-id.xml) — **Отклонить**. Уроки в разных ветвях ссылаются на один документ `A7F2`.
 - [README.md](README.md) — Описание содержимого каталога.

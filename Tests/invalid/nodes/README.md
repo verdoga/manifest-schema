@@ -18,4 +18,10 @@
 - [node-parent-negative.xml](node-parent-negative.xml) — **Отклонить**. Отрицательный номер родителя.
 - [node-missing-parent.xml](node-missing-parent.xml) — **Отклонить**. Отсутствует ссылка на родителя.
 - [node-missing-order.xml](node-missing-order.xml) — **Отклонить**. Отсутствует обязательная позиция.
+- [unit-empty-description.xml](unit-empty-description.xml) — **Отклонить**. Описание пустое.
+- [unit-blank-description.xml](unit-blank-description.xml) — **Отклонить**. Описание состоит из пробелов.
+- [unit-duplicate-description.xml](unit-duplicate-description.xml) — **Отклонить**. Описание повторяется дважды.
+- [section-empty-description.xml](section-empty-description.xml) — **Отклонить**. Описание пустое.
+- [section-blank-description.xml](section-blank-description.xml) — **Отклонить**. Описание состоит из пробелов.
+- [section-duplicate-description.xml](section-duplicate-description.xml) — **Отклонить**. Описание повторяется дважды.
 - [README.md](README.md) — Описание содержимого каталога.

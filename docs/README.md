@@ -5,4 +5,5 @@
 - [documentation-style.md](documentation-style.md) — Правила оформления документации Language Manifest и файлов `README.md`.
 - [meta.md](meta.md) — Проверка хронологии создания и обновления манифеста.
 - [nodes.md](nodes.md) — Построение дерева курса, выдача номеров и наследование видимости.
+- [import.md](import.md) — Первичный импорт и синхронизация курса в Moodle.
 - [README.md](README.md) — Описание содержимого каталога.
